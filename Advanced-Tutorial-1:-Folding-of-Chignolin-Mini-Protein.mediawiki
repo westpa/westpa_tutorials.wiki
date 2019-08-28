@@ -6,11 +6,8 @@ Protein folding processes have been challenging to simulate due to the relativel
 This tutorial demonstrates how steady state WE simulations can be used to generate pathways and rate constants for both protein folding and unfolding processes.
 
 Specific learning objectives include:
-*How to use brute force simulations to identify appropriate
-initial and/or a target states
-*How to obtain the probability flux into the target state
-of a WESTPA simulation, how to convert it to a mean
-rate constant, and how to interpret the results
+*How to use brute force simulations to identify appropriate initial and/or a target states
+*How to obtain the probability flux into the target state of a WESTPA simulation, how to convert it to a mean rate constant, and how to interpret the results
 
 === Prerequisites ===
 Users should have completed the Basic Tutorial.
