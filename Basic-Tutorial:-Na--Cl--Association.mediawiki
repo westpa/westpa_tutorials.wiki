@@ -1,0 +1,48 @@
+= Na+/Cl- Association using OpenMM 7.3 = 
+== Introduction ==
+This tutorial involves carrying out a WE simulation of a molecular association process: Na<sup>+</sup>Cl<sup>-</sup> association. 
+A user having completed this tutorial should be able to set up a simple WE simulation using the WESTPA software and develop an intuition for how changes in the WE parameters will influence the efficiency of sampling a process of interest, thus allowing that user to choose appropriate parameters for that process.
+
+=== Learning Objectives === 
+Though we strive to make the WESTPA software as user-friendly as possible, there are many system-specific parameters that must be carefully specified. The purpose of this basic tutorial is to introduce a new user to WESTPA and have that user become familiar with the flow of setting up and running a WE simulation.
+
+Specific learning objectives are:
+*Become familiar with the main simulation directory layout
+*Choose a progress coordinate
+*Choose an appropriate binning scheme
+*Prepare input files
+*Monitor a simulation
+
+== Prerequisites ==
+
+=== Computational Requirements ===
+
+== Setting up a WE Simulation Using WESTPA ==
+
+=== Overview ===
+
+=== The System ===
+
+=== Choosing an Initial State ===
+
+=== Files for Dynamic Propagation ===
+
+=== Preparing the System Environment ===
+
+=== Equilibrium vs Steady State WE ===
+
+=== Progress Coordinate, Binning Scheme and tau value ===
+
+=== Other WE Parameters ===
+
+=== Trajectory Imaging ===
+
+== Initializing the WE Simulation ==
+
+== Running the WE Simulation ==
+
+== Monitoring the WE Simulation ==
+
+== Analyzing the WE Simulation ==
+
+== Conclusion ==
