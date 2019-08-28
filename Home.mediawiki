@@ -4,4 +4,4 @@ All of the tutorials described in out best practices manuscript (and many more) 
 
 == Manuscript Tutorials ==
 
-[[Basic Tutorial: Na Cl Association]]
+[[Basic Tutorial: Na  Cl  Association]]
