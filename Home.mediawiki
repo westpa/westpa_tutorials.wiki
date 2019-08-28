@@ -4,6 +4,8 @@ All of the tutorials described in out best practices manuscript (and many more) 
 
 == Manuscript Tutorials ==
 
+=== Introductory Tutorials ===
+
 [[Basic Tutorial: Na  Cl  Association]]
 
 [[Intermediate Tutorial: P53 Peptide Conformational Sampling]]
@@ -11,3 +13,7 @@ All of the tutorials described in out best practices manuscript (and many more) 
 [[Advanced Tutorial 1: Folding of Chignolin Mini Protein]]
 
 [[Advanced Tutorial 2: K  18 Crown 6 Ether Dissociation with the WExplore Plugin]]
+
+=== Analysis Tutorials ===
+
+[[Analysis Tutorial 1: Calculating Progress Coordinates Using External Analysis Suites]]
