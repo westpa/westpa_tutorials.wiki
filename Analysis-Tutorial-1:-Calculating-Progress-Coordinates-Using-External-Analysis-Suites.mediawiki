@@ -1,0 +1,18 @@
+= Calculating Progress Coordinates Using MDAnalysis and MDTraj =
+== Introduction ==
+Here we will demonstrate how to write scripts for calculating custom progress coordinates for WESTPA simulations using the external analysis suites, MDTraj and MDAnalysis [44–46]. A prerequisite to this tutorial is completion of the Basic Tutorial. You will also need to install the MDTraj or MDAnalysis analysis suites. Other required files are provided on GitHub.
+
+=== Learning Objetcives ===
+The specific learning objective of this tutorial is to calculate progress coordinates using an external analysis suite (MDAnalysis or MDTraj).
+
+== Explanation of Files and Scripts ==
+
+== Running the Simulation ==
+
+== Using the MDAnalysis Analysis Suite ==
+
+== Using the MDTraj Analysis Suite ==
+
+== Conclusion ==
+
+
