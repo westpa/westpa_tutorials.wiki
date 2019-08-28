@@ -17,3 +17,5 @@ All of the tutorials described in out best practices manuscript (and many more) 
 === Analysis Tutorials ===
 
 [[Analysis Tutorial 1: Calculating Progress Coordinates Using External Analysis Suites]]
+
+[[Analysis Tutorial 2: The w_ipa Analysis Tool]]
