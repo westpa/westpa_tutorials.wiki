@@ -2,6 +2,8 @@ Welcome to the Westpa Tutorials wiki! 👋  Whether you are a beginner or an exp
 
 All of the tutorials described in out best practices manuscript (and many more) can be found linked to this page.
 
+THIS PAGE IS IN PROGRESS. CHECK BACK IN NOVEMBER FOR A COMPLETED SET OF TUTORIALS. FOR NOW, SEE THE TUTORIALS IN OUR LIVECOMS PAPER.
+
 == Manuscript Tutorials ==
 
 === Introductory Tutorials ===
